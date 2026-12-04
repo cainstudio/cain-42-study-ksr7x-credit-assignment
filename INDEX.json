@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr7x-credit-assignment-2026-12-01",
+  "seal": "OMEGA-000001590",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T20:27:08Z",
+  "sealed_merkle_root": "77eea96bc430426edc7c28a5d5659bd8c2808b2a7752250851a688e7c1e23c37",
+  "root_matches": true,
+  "study_verdict": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED"
+ }
+]

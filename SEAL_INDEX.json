@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr7x-credit-assignment-2026-12-01": {
+   "seal_label": "OMEGA-000001590",
+   "seal_number": 1590,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "77eea96bc430426edc7c28a5d5659bd8c2808b2a7752250851a688e7c1e23c37",
+   "verifier": "verify_ksr7_offline.py: exit 0 \u00b7 KSR-7 offline verification: 45/45 checks",
+   "ip_flagged": 0,
+   "decision_id": "fd_0a6134de76c440c69fe56c3d",
+   "sealed_at": "2026-12-01T20:27:08Z",
+   "bundle": "https://clawx.click/evidence/ksr7x-credit-assignment-2026-12-01/"
+  }
+ }
+}
