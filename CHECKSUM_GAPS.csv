@@ -1,0 +1,9 @@
+list,listed_file,listed_sha256,finding,public_copy_repository,public_copy_path,in_private_archive
+bundle/ksr7x-credit-assignment-2026-12-01/BASELINE_REPRODUCTION_MANIFEST.json,cain/ksr7/engine.py,dac55f78c3278e38f601a4e185edcccc10c257012991ffe934c96230424956ea,no public copy,,,no
+bundle/ksr7x-credit-assignment-2026-12-01/BASELINE_REPRODUCTION_MANIFEST.json,cain/ksr7/run.py,97c00d3c6721ca72c7ccb16df5eb55c84b144761d7c77b7fc5dcc380f82ba5de,no public copy,,,no
+bundle/ksr7x-credit-assignment-2026-12-01/BASELINE_REPRODUCTION_MANIFEST.json,cain/ksr7/analyze.py,e6940f0e54f4b2ea676806493f574b0caed34fccbef7442c41977847ad854e0c,no public copy,,,no
+bundle/ksr7x-credit-assignment-2026-12-01/BASELINE_REPRODUCTION_MANIFEST.json,cain/ksr7/verify_core.py,5696b696482a6212ff136547feabc7dedc2881c99b37ad12227f2200b1854db6,no public copy,,,no
+bundle/ksr7x-credit-assignment-2026-12-01/BASELINE_REPRODUCTION_MANIFEST.json,cain/ksr7b/run.py,5b8fc88e1b29fab00be974f0f0a81b2c1349e78cf40fd2150bd5084444f60715,no public copy,,,no
+bundle/ksr7x-credit-assignment-2026-12-01/BASELINE_REPRODUCTION_MANIFEST.json,cain/ksr7b/analyze.py,4ac99261be63386ca4868ca3c15adbdec9e8d0911704df0d80b44b6a64c90d7f,no public copy,,,no
+bundle/ksr7x-credit-assignment-2026-12-01/BASELINE_REPRODUCTION_MANIFEST.json,cain/ksr7c/run.py,9d2973f00885dc11b773fd61d1ea2b73919dd760bedb3612239bebe7254e1d2c,no public copy,,,no
+bundle/ksr7x-credit-assignment-2026-12-01/BASELINE_REPRODUCTION_MANIFEST.json,cain/ksr7c/analyze.py,a947b64b1212a6a56102b54f97d8414599b82ce576a500271be12aeb3228c454,no public copy,,,no
